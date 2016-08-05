@@ -4,7 +4,27 @@
 
 ![Fork-based GitHub workflow](http://imgur.com/01wn08d.png)
 
-*Elaboration needed*
+On this project, we follow a fork-based workflow. Here are the steps for contributing:
+
+1. Claim an issue on [our issue tracker][open issue] by assigning it to yourself
+   (core team member) or commenting. If the issue doesn't exist yet, open it.
+
+[open issue]: https://github.com/rubyforgood/habitat_humanity/issues
+
+2. Fork the repo and check out a new branch for your issue: `git checkout -b <concise issue desc>`
+
+3. Run `./bin/setup`.
+
+4. Run the tests. We only take pull requests with passing tests, and it's great
+   to know that you have a clean slate: `bundle exec rake`
+
+5. Add a test for your change. If you are adding functionality or fixing a
+   bug, you should add a test!
+
+6. Make the test pass.
+
+7. Push to your fork and submit a pull request. See [Pull Requests](#pull-requests) below for details.
+
 
 ### Core Team Members
 
@@ -22,8 +42,14 @@ For tips on getting your pull request accepted quickly, check out [Pull Request 
 
 
 
-## Warnings
+## Commandments
 
-**Do not** push to `master`
+:-1: **Do not** push to `habitat_humanity/master`
 
-**Do not** merge your own pull request without review
+:-1: **Do not** merge your own pull request without review
+
+:-1: **Do not** merge in a pull request with a failing build
+
+:+1: **Do** use concise, descriptive branch names
+
+:+1: **Do** write helpful commit messages that describe intent and reasoning
