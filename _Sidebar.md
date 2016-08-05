@@ -2,9 +2,9 @@
 
 - [Getting Started]
 - [Contribution Guide]
+- [Git Workflow]
 - [Pull Request Tips]
 - [Development Tools]
-- [Git Workflow]
 - [Testing]
 - [Contact]
 
