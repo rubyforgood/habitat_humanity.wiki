@@ -8,7 +8,13 @@ You can run the tests with
 rspec
 ```
 
-or by running the default rake task with
+and lint/check for style violations with
+
+```bash
+rubocop
+```
+
+Or, you can run both with default rake task:
 
 ```bash
 rake
