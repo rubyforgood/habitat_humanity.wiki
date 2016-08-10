@@ -9,13 +9,9 @@
 - [Contact]
 
 [Getting Started]:  https://github.com/rubyforgood/habitat_humanity/wiki/Getting-Started-with-Development
-[Contribution Guide]: https://github.com/rubyforgood/habitat_humanity/blob/master/CONTRIBUTING.md
+[Contribution Guide]: https://github.com/rubyforgood/habitat_humanity/tree/lee/onboarding-docs/CONTRIBUTING.md
 [Pull Request Tips]: https://github.com/rubyforgood/habitat_humanity/wiki/Before-Submitting-Your-PR
 [Development Tools]: https://github.com/rubyforgood/habitat_humanity/wiki/Development-Tools
 [Git Workflow]: https://github.com/rubyforgood/habitat_humanity/wiki/Git-Workflow
 [Testing]: https://github.com/rubyforgood/habitat_humanity/wiki/Testing
 [Contact]: https://github.com/rubyforgood/habitat_humanity/wiki/Developer-Contacts
-
-## User Guides
-
-- Include user-oriented pages
