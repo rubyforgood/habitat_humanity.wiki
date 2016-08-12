@@ -8,7 +8,7 @@ There are more pages as well–check the **Developer Guides** sidebar to the lef
 
 Still have questions? You can find the team contact information in **[Contact]**, though the best way to contact us is with **[Slack]**.
 
-[Contribution Guide]: https://github.com/rubyforgood/habitat_humanity/tree/lee/onboarding-docs/CONTRIBUTING.md
+[Contribution Guide]: https://github.com/rubyforgood/habitat_humanity/blob/master/CONTRIBUTING.md
 [Git Workflow]:       https://github.com/rubyforgood/habitat_humanity/wiki/Git-Workflow
 [Pull Request Tips]:  https://github.com/rubyforgood/habitat_humanity/wiki/Before-Submitting-Your-PR
 [Contact]:            https://github.com/rubyforgood/habitat_humanity/wiki/Developer-Contacts
