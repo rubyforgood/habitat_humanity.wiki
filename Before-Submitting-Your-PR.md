@@ -12,4 +12,4 @@ Finished your issue and ready to open a pull request? Follow these tips to help 
 
 For more up-to-date information about contribution guidelines for this project, please check out our [Contribution Guide].
 
-[Contribution Guide]: https://github.com/rubyforgood/habitat_humanity/tree/lee/onboarding-docs/CONTRIBUTING.md
+[Contribution Guide]: https://github.com/rubyforgood/habitat_humanity/blob/master/CONTRIBUTING.md
