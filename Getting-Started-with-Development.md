@@ -6,7 +6,7 @@ If you're new to this project, start by reading the **[Contribution Guide]** tha
 
 There are more pages as well–check the **Developer Guides** sidebar to the left to see all that we have to offer!
 
-**New to Open Source? :octocat:** We'd love to help you get your first contribution! Check out our unclaimed issues tagged **"[great first issue!]"** We strive to make these issues detailed, clearly defined, and narrow scope, which makes them great for someone new to our project or to open source!
+**New to Open Source? :octocat:** We'd love to be your first contribution! Check out our unclaimed issues tagged **"[great first issue!]"** We strive to make these issues detailed, clearly defined, and narrow scope, which makes them great for someone new to our project or to open source!
 
 Still have questions? You can find the team contact information in **[Contact]**, though the best way to contact us is with **[Slack]**.
 
